@@ -80,6 +80,8 @@ WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A 
 
 One Knob uses [JUCE](https://juce.com) under the AGPLv3, the VST 3 SDK (MIT) and LV2 (ISC); see [THIRDPARTY.md](THIRDPARTY.md).
 
+Developed with the help of LLM coding tools.
+
 ## ☕ Support the Project
 
 One Knob is completely free and open-source. If it finds a place in your mixes, you can
